@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FindAPaw - Pet Adoption</title>
+  <style>
+    /* Visual Framework: Clean, consistent typography, spacing, and brand colors */
+    :root {
+      --primary-color: #ff6b6b;
+      --secondary-color: #4ecdc4;
+      --text-main: #333;
+      --text-muted: #666;
+      --bg-color: #f7f9fc;
+      --surface-color: #ffffff;
+      --border-color: #e1e4e8;
+      --error-color: #e74c3c;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text-main);
+      background-color: var(--bg-color);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: var(--surface-color);
+      padding: 1rem 2rem;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      color: var(--primary-color);
+      font-size: 1.5rem;
+    }
+
+    /* Center Stage: Hero section commanding attention */
+    .hero {
+      text-align: center;
+      padding: 4rem 2rem;
+      background-color: var(--surface-color);
+      margin-bottom: 2rem;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Titled Sections: Structured layout for the form */
+    .container {
+      max-width: 600px;
+      margin: 0 auto 4rem auto;
+      background: var(--surface-color);
+      padding: 2.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      margin-top: 0;
+      margin-bottom: 0.5rem;
+      border-bottom: 2px solid var(--primary-color);
+      display: inline-block;
+      padding-bottom: 0.5rem;
+    }
+
+    .section-description {
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+    }
+
+    /* Form Styles */
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Input Hints */
+    .input-hint {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+      font-weight: normal;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary-color);
+      box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.1);
+    }
+
+    /* Radio buttons for small closed sets */
+    .radio-group {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .radio-label {
+      display: flex;
+      align-items: center;
+      font-weight: normal;
+      cursor: pointer;
+    }
+
+    .radio-label input {
+      margin-right: 0.5rem;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    button[type="submit"] {
+      background-color: var(--primary-color);
+      color: white;
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 100%;
+      transition: background-color 0.2s;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #e05e5e;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FindAPaw</h1>
+    <nav>
+      <!-- Navigation placeholders -->
+      <a href="#" style="color: var(--text-muted); text-decoration: none;">Available Pets</a>
+    </nav>
+  </header>
+
+  <!-- Center Stage -->
+  <section class="hero">
+    <h2>Give a Pet a Forever Home</h2>
+    <p>We connect loving families with pets in need. Fill out the application below to start your adoption journey today.</p>
+  </section>
+
+  <!-- Titled Sections -->
+  <main class="container">
+    <h3 class="section-title">Adoption Application</h3>
+    <p class="section-description">Please provide your details, and our team will get back to you within 48 hours.</p>
+
+    <form action="#" method="POST" id="adoption-form">
+      
+      <div class="form-group">
+        <label for="fullName">Full Name</label>
+        <!-- Input Prompt -->
+        <input type="text" id="fullName" name="fullName" placeholder="Jane Doe" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">
+          Email Address
+          <!-- Input Hints -->
+          <span class="input-hint">We'll use this to send you application updates.</span>
+        </label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">
+          Phone Number
+          <!-- Forgiving Format implied -->
+          <span class="input-hint">Enter your preferred contact number (e.g., 555-0198).</span>
+        </label>
+        <input type="tel" id="phone" name="phone" placeholder="(555) 555-5555" required>
+      </div>
+
+      <div class="form-group">
+        <label>Home Type</label>
+        <!-- Small closed set -> Radio Buttons instead of dropdown -->
+        <div class="radio-group">
+          <!-- Good Defaults: defaulting to House as a standard base option (or leave blank for explicit choice, but showing both) -->
+          <label class="radio-label">
+            <input type="radio" name="homeType" value="house" checked> House
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="homeType" value="apartment"> Apartment
+          </label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Why do you want to adopt?</label>
+        <textarea id="message" name="message" placeholder="Tell us a little bit about your lifestyle and why you're looking for a pet..." required></textarea>
+      </div>
+
+      <button type="submit">Submit Application</button>
+    </form>
+  </main>
+
+  <script>
+    // Just a quick mock for Error Messages pattern
+    document.getElementById('adoption-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Application submitted successfully! (This is a demo)');
+    });
+  </script>
+</body>
+</html>
