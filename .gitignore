@@ -1,0 +1,83 @@
+# Dependencies
+node_modules/
+
+# Build output
+out/
+
+dist/
+
+# Build artifacts
+*.log
+tmp*
+*.tmp
+*.bak
+
+# VSCode
+.vscode/
+
+# IDE
+.idea/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS
+.DS_Store
+.DS_Store**
+*.DS_Store
+
+# Editors
+*.swp
+*.swo
+*~
+
+# Temporary files
+*~
+*.bak
+*.cache
+
+# Node.js
+.npm
+.npmrc
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Other logs and runtime files
+*.log
+*.pid
+
+# Media
+*.mp4
+*.avi
+*.mov
+
+# Audio
+*.mp3
+*.wav
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+
+# Package managers
+package-lock.json
+cargo.lock
+yarn.lock
+
+# Testing
+.coverage
+.nyc_output
+
+# Cypress
+cypress/screenshots/
+cypress/videos/
